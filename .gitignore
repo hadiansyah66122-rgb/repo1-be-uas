@@ -1,0 +1,7 @@
+.DS_Store
+config.php
+.claude/
+.gemini/
+.antigravity/
+.cursor/
+.windsurf/
